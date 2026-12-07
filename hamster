@@ -1,0 +1,64 @@
+repeat task.wait() until game:IsLoaded()
+
+getgenv().APL_CONFIG = {
+    -- ===== Goals =====
+    SOULKING = true,          -- roll for Soul King (false = farm diamonds only)
+    SOULKING_MORE = true,     -- keep rolling after getting a Soul King (false = stop after the first one)
+    SOULKING_AT = 50000,    -- start rolling only once diamonds reach this amount
+    MYTHIC_ROLL = true,      -- roll to collect mythics
+    MYTHIC_COUNT = 1,         -- how many mythics to get
+    STARTER_ROLL = 50000,     -- new account: first banner roll (0 = don't roll)
+    ROLL_KEEP = 0,         -- always keep at least this many diamonds
+    CODES = { "60KCCU","50KCCU","40KCCU","30KCCU","20KCCU", "SORRYRESET!", "JUSTICEFORCRYUX!", "THANKYOUCCU!", "MAINT" },
+
+    -- ===== Modes to play =====
+    STORY = true,             -- push Story stages
+    RAID = true,              -- join Raid
+    RAID_BOSS = "gun",        -- "gun" Gun Devil (Maw) | "golem" Siege Golem | "twin" Twin Devils | "loop" cycle through all bosses | { "gun", "twin" } cycle through only the selected ones
+    RAID_LOOP_WINS = 5,       -- loop mode: how many wins per boss before switching
+    RUSH = true,              -- Boss Rush every 1 hour
+    RAMEN = true,             -- eat food that increases diamonds
+    TAVERN = true,            -- send characters on guild missions
+    GUILD_CLAIMS = false,      -- collect guild rewards
+    GUILD_BOSS = false,       -- fight the guild boss
+    FRIENDS = true,           -- chickens add each other as friends (diamond buff)
+    FRIENDS_REJOIN = true,    -- rejoin so the game counts the friend buff
+
+    -- ===== Guild =====
+    GUILD = { ENABLE = false }, -- automatically join the Hamster guild
+
+    -- ===== Team =====
+    TEAM_FOCUS = "dps",       -- "dps" or "power"
+    TEAM_COMP = { fighter = 2, tank = 1, healer = 1 },
+    TEAMUP = true,            -- use combo pairs
+    AUTO_TEAM = true,         -- builds the strongest team automatically
+    TEAM_GEAR = true,         -- build the team while also factoring in gear
+    AUTO_AWAKEN = true,       -- awaken automatically
+    AUTO_DUPE = true,         -- use duplicate characters to upgrade stars
+    AUTO_SCROLL = true,       -- use XP scrolls
+
+    -- ===== Items =====
+    AUTO_GEAR = true,         -- equip the best gear
+    GEAR_UPGRADE = true,      -- upgrade gear on the team
+    GEAR_UP_KEEP = 0,         -- keep this many diamonds when upgrading gear
+    AUTO_SELL = { common = "S", epic = "SA", legendary = "SABC", mythic = "SABCD" }, -- grades to keep, sell the rest
+    KEEP_PER_TYPE = 2,        -- how many pieces of each gear type to keep
+    AUTO_PET = true,          -- hatch eggs + equip pets
+    AUTO_CREST = true,        -- roll crests
+
+    -- ===== Save machine resources =====
+    PERF = {
+        NO_3D = true,         -- turn off 3D
+        LOW_GFX = true,       -- lowest graphics
+        HIDE_GUI = true,     -- true = game screen goes black, saves CPU
+        FPS_CAP = 5,          -- lock FPS
+    },
+    ANTI_AFK = true,          -- prevent AFK kick
+    CLOSE_POPUPS = true,      -- close popup windows
+    UNLOCK_PASS = true,       -- unlock the pass on screen (visual only)
+    HUD = true,               -- HAMSTER DIWA window
+    STATUS = false,            -- send status to the rejoin handler
+}
+
+script_key = "hamsterdiwa-H424OKzPlB6krh03iDYFKp2x"
+loadstring(game:HttpGet("https://hamsterdiwa.com/loader/AnimePixelLegends"))()
