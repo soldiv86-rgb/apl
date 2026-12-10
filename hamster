@@ -2,62 +2,62 @@ repeat task.wait() until game:IsLoaded()
 
 getgenv().APL_CONFIG = {
     -- ===== Goals =====
-    SOULKING = true,          -- roll for Soul King (false = farm diamonds only)
-    SOULKING_MORE = true,     -- keep rolling after getting a Soul King (false = stop after the first one)
-    SOULKING_AT = 50000,    -- start rolling only once diamonds reach this amount
-    MYTHIC_ROLL = true,      -- roll to collect mythics
-    MYTHIC_COUNT = 1,         -- how many mythics to get
-    STARTER_ROLL = 50000,     -- new account: first banner roll (0 = don't roll)
-    ROLL_KEEP = 0,         -- always keep at least this many diamonds
-    CODES = { "60KCCU","50KCCU","40KCCU","30KCCU","20KCCU", "SORRYRESET!", "JUSTICEFORCRYUX!", "THANKYOUCCU!", "MAINT" },
+    SOULKING = false,          -- Roll for Soul King (false = farm gems only)
+    SOULKING_MORE = true,     -- Keep rolling after getting Soul King (false = stop after the first one)
+    SOULKING_AT = 1000000,    -- Start rolling once gems reach this amount
+    MYTHIC_ROLL = false,      -- Roll to collect Mythics
+    MYTHIC_COUNT = 2,         -- How many Mythics to get
+    STARTER_ROLL = 50000,     -- New account: first banner roll amount (0 = don't roll)
+    ROLL_KEEP = 3000,         -- Minimum gems to keep in reserve
+    CODES = { "310KCCU", "200KCCU", "150KCCU", "100KCCU", "50KCCU"},
 
-    -- ===== Modes to play =====
-    STORY = true,             -- push Story stages
-    RAID = true,              -- join Raid
-    RAID_BOSS = "gun",        -- "gun" Gun Devil (Maw) | "golem" Siege Golem | "twin" Twin Devils | "loop" cycle through all bosses | { "gun", "twin" } cycle through only the selected ones
-    RAID_LOOP_WINS = 5,       -- loop mode: how many wins per boss before switching
+    -- ===== Game modes =====
+    STORY = true,             -- Push Story stages
+    RAID = true,              -- Run Raids
+    RAID_BOSS = "loop",        -- "gun" Gun Devil (Maw) | "golem" Siege Golem | "twin" Twin Devils | "loop" cycle all bosses | { "gun", "twin" } cycle only the selected ones
+    RAID_LOOP_WINS = 5,       -- Loop mode: wins per boss before switching
     RUSH = true,              -- Boss Rush every 1 hour
-    RAMEN = true,             -- eat food that increases diamonds
-    TAVERN = true,            -- send characters on guild missions
-    GUILD_CLAIMS = false,      -- collect guild rewards
-    GUILD_BOSS = false,       -- fight the guild boss
-    FRIENDS = true,           -- chickens add each other as friends (diamond buff)
-    FRIENDS_REJOIN = true,    -- rejoin so the game counts the friend buff
+    RAMEN = true,             -- Eat food for a gem boost
+    TAVERN = true,            -- Send units on guild missions
+    GUILD_CLAIMS = true,      -- Claim guild rewards
+    GUILD_BOSS = false,       -- Fight the guild boss
+    FRIENDS = true,           -- Alt accounts add each other as friends (gem buff)
+    FRIENDS_REJOIN = false,    -- Rejoin so the game counts the friend buff
 
     -- ===== Guild =====
-    GUILD = { ENABLE = false }, -- automatically join the Hamster guild
+    GUILD = { ENABLE = false }, -- Auto-join the Hamster guild
 
     -- ===== Team =====
     TEAM_FOCUS = "dps",       -- "dps" or "power"
     TEAM_COMP = { fighter = 2, tank = 1, healer = 1 },
-    TEAMUP = true,            -- use combo pairs
-    AUTO_TEAM = true,         -- builds the strongest team automatically
-    TEAM_GEAR = true,         -- build the team while also factoring in gear
-    AUTO_AWAKEN = true,       -- awaken automatically
-    AUTO_DUPE = true,         -- use duplicate characters to upgrade stars
-    AUTO_SCROLL = true,       -- use XP scrolls
+    TEAMUP = true,            -- Use combo pairs
+    AUTO_TEAM = true,         -- Auto-build the strongest team
+    TEAM_GEAR = true,         -- Factor gear into team building
+    AUTO_AWAKEN = true,       -- Auto-awaken
+    AUTO_DUPE = true,         -- Use duplicate units to raise stars
+    AUTO_SCROLL = true,       -- Use XP scrolls
 
     -- ===== Items =====
-    AUTO_GEAR = true,         -- equip the best gear
-    GEAR_UPGRADE = true,      -- upgrade gear on the team
-    GEAR_UP_KEEP = 0,         -- keep this many diamonds when upgrading gear
-    AUTO_SELL = { common = "S", epic = "SA", legendary = "SABC", mythic = "SABCD" }, -- grades to keep, sell the rest
-    KEEP_PER_TYPE = 2,        -- how many pieces of each gear type to keep
-    AUTO_PET = true,          -- hatch eggs + equip pets
-    AUTO_CREST = true,        -- roll crests
+    AUTO_GEAR = true,         -- Equip the best gear
+    GEAR_UPGRADE = true,      -- Upgrade gear on team units
+    GEAR_UP_KEEP = 0,         -- Gems to keep when upgrading gear
+    AUTO_SELL = { common = "", epic = "S", legendary = "SABC", mythic = "SABCD" }, -- Grades to keep; sell the rest
+    KEEP_PER_TYPE = 2,        -- How many gear pieces to keep per type
+    AUTO_PET = true,          -- Hatch eggs + equip pets
+    AUTO_CREST = true,        -- Roll crests
 
-    -- ===== Save machine resources =====
+    -- ===== Performance saving =====
     PERF = {
-        NO_3D = true,         -- turn off 3D
-        LOW_GFX = true,       -- lowest graphics
-        HIDE_GUI = true,     -- true = game screen goes black, saves CPU
-        FPS_CAP = 5,          -- lock FPS
+        NO_3D = true,         -- Disable 3D rendering
+        LOW_GFX = true,       -- Lowest graphics
+        HIDE_GUI = true,     -- true = black game screen, saves CPU
+        FPS_CAP = 5,          -- FPS cap
     },
-    ANTI_AFK = true,          -- prevent AFK kick
-    CLOSE_POPUPS = true,      -- close popup windows
-    UNLOCK_PASS = true,       -- unlock the pass on screen (visual only)
+    ANTI_AFK = true,          -- Prevent AFK disconnect
+    CLOSE_POPUPS = true,      -- Close popup windows
+    UNLOCK_PASS = true,       -- Unlock pass on screen (visual only)
     HUD = true,               -- HAMSTER DIWA window
-    STATUS = false,            -- send status to the rejoin handler
+    STATUS = true,            -- Send status to the rejoin tool
 }
 
 script_key = "hamsterdiwa-H424OKzPlB6krh03iDYFKp2x"
