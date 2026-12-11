@@ -8,7 +8,7 @@ getgenv().APL_CONFIG = {
     MYTHIC_ROLL = false,      -- Roll to collect Mythics
     MYTHIC_COUNT = 2,         -- How many Mythics to get
     STARTER_ROLL = 50000,     -- New account: first banner roll amount (0 = don't roll)
-    ROLL_KEEP = 500000,         -- Minimum gems to keep in reserve
+    ROLL_KEEP = 0,         -- Minimum gems to keep in reserve
     CODES = { "310KCCU", "200KCCU", "150KCCU", "100KCCU", "50KCCU"},
 
     -- ===== Game modes =====
