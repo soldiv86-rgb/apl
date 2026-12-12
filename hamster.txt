@@ -1,0 +1,64 @@
+repeat task.wait() until game:IsLoaded()
+
+getgenv().APL_CONFIG = {
+    -- ===== Goals =====
+    SOULKING = true,          -- Roll for Soul King (false = farm gems only)
+    SOULKING_MORE = true,     -- Keep rolling after getting Soul King (false = stop after the first one)
+    SOULKING_AT = 100000,    -- Start rolling once gems reach this amount
+    MYTHIC_ROLL = false,      -- Roll to collect Mythics
+    MYTHIC_COUNT = 2,         -- How many Mythics to get
+    STARTER_ROLL = 50000,     -- New account: first banner roll amount (0 = don't roll)
+    ROLL_KEEP = 0,         -- Minimum gems to keep in reserve
+    CODES = { "310KCCU", "200KCCU", "150KCCU", "100KCCU", "50KCCU"},
+
+    -- ===== Game modes =====
+    STORY = true,             -- Push Story stages
+    RAID = true,              -- Run Raids
+    RAID_BOSS = "loop",        -- "gun" Gun Devil (Maw) | "golem" Siege Golem | "twin" Twin Devils | "loop" cycle all bosses | { "gun", "twin" } cycle only the selected ones
+    RAID_LOOP_WINS = 5,       -- Loop mode: wins per boss before switching
+    RUSH = true,              -- Boss Rush every 1 hour
+    RAMEN = true,             -- Eat food for a gem boost
+    TAVERN = true,            -- Send units on guild missions
+    GUILD_CLAIMS = true,      -- Claim guild rewards
+    GUILD_BOSS = false,       -- Fight the guild boss
+    FRIENDS = true,           -- Alt accounts add each other as friends (gem buff)
+    FRIENDS_REJOIN = false,    -- Rejoin so the game counts the friend buff
+
+    -- ===== Guild =====
+    GUILD = { ENABLE = false }, -- Auto-join the Hamster guild
+
+    -- ===== Team =====
+    TEAM_FOCUS = "dps",       -- "dps" or "power"
+    TEAM_COMP = { fighter = 2, tank = 1, healer = 1 },
+    TEAMUP = true,            -- Use combo pairs
+    AUTO_TEAM = true,         -- Auto-build the strongest team
+    TEAM_GEAR = true,         -- Factor gear into team building
+    AUTO_AWAKEN = true,       -- Auto-awaken
+    AUTO_DUPE = true,         -- Use duplicate units to raise stars
+    AUTO_SCROLL = true,       -- Use XP scrolls
+
+    -- ===== Items =====
+    AUTO_GEAR = true,         -- Equip the best gear
+    GEAR_UPGRADE = true,      -- Upgrade gear on team units
+    GEAR_UP_KEEP = 0,         -- Gems to keep when upgrading gear
+    AUTO_SELL = { common = "", epic = "S", legendary = "SABC", mythic = "SABCD" }, -- Grades to keep; sell the rest
+    KEEP_PER_TYPE = 2,        -- How many gear pieces to keep per type
+    AUTO_PET = true,          -- Hatch eggs + equip pets
+    AUTO_CREST = true,        -- Roll crests
+
+    -- ===== Performance saving =====
+    PERF = {
+        NO_3D = true,         -- Disable 3D rendering
+        LOW_GFX = true,       -- Lowest graphics
+        HIDE_GUI = true,     -- true = black game screen, saves CPU
+        FPS_CAP = 5,          -- FPS cap
+    },
+    ANTI_AFK = true,          -- Prevent AFK disconnect
+    CLOSE_POPUPS = true,      -- Close popup windows
+    UNLOCK_PASS = true,       -- Unlock pass on screen (visual only)
+    HUD = true,               -- HAMSTER DIWA window
+    STATUS = true,            -- Send status to the rejoin tool
+}
+
+script_key = "hamsterdiwa-H424OKzPlB6krh03iDYFKp2x"
+loadstring(game:HttpGet("https://hamsterdiwa.com/loader/AnimePixelLegends"))()
