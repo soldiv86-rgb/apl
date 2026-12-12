@@ -14,7 +14,9 @@ getgenv().APL_CONFIG = {
     -- ===== Game modes =====
     STORY = true,             -- Push Story stages
     RAID = true,              -- Run Raids
-    RAID_BOSS = "loop",        -- "gun" Gun Devil (Maw) | "golem" Siege Golem | "twin" Twin Devils | "loop" cycle all bosses | { "gun", "twin" } cycle only the selected ones
+    RAID_BOSS = "loop",-- "gun" Gun Devil (Maw) | "golem" Siege Golem | "twin" Twin Devils | "loop" cycle all bosses | { "gun", "twin" } cycle only the selected ones
+    RAID_FOCUS = true,
+	RAID_FOCUS_DIFF = 2,
     RAID_LOOP_WINS = 5,       -- Loop mode: wins per boss before switching
     RUSH = true,              -- Boss Rush every 1 hour
     RAMEN = true,             -- Eat food for a gem boost
